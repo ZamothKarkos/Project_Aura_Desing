@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Studio Aura — Design de Interiores & Arquitetura. Luxo discreto, precisão técnica e curadoria de espaços."
+    />
+    <title>Studio Aura — Design de Interiores & Arquitetura</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./src/css/styles.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="wordmark" href="#topo" aria-label="Studio Aura — voltar ao topo">
+          <span class="wordmark__kicker">STUDIO</span>
+          <span class="wordmark__name">AURA</span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação">
+          <a class="nav__link" href="#jornada">Jornada</a>
+          <a class="nav__link" href="#portfolio">Portfólio</a>
+          <a class="nav__link" href="#sobre">Sobre</a>
+          <a class="nav__link" href="#depoimentos">Depoimentos</a>
+          <a class="nav__link" href="#contato">Contato</a>
+        </nav>
+
+        <div class="header-cta">
+          <a class="btn btn--ghost btn--sm" href="#contato">Orçamento</a>
+        </div>
+      </div>
+      <div class="header-line" aria-hidden="true"></div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="topo" aria-label="Abertura">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-media__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          >
+            <source src="./src/assets/interior-dark-video.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-media__scrim"></div>
+          <div class="hero-media__grain"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-left">
+            <p class="kicker">Design de interiores & arquitetura</p>
+            <h1 class="display">Studio Aura</h1>
+            <p class="subhead">
+              Luxo discreto, precisão técnica e curadoria de espaços — do conceito à
+              entrega final.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#portfolio">Ver projetos</a>
+              <a class="btn btn--ghost" href="#jornada">Como trabalhamos</a>
+            </div>
+
+            <div class="hero-metrics" aria-label="Destaques">
+              <div class="metric">
+                <div class="metric__value">10+</div>
+                <div class="metric__label">anos de prática</div>
+              </div>
+              <div class="metric">
+                <div class="metric__value">Curadoria</div>
+                <div class="metric__label">materiais e luz</div>
+              </div>
+              <div class="metric">
+                <div class="metric__value">Entrega</div>
+                <div class="metric__label">com rigor técnico</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right" aria-hidden="true">
+            <div class="hero-frame">
+              <div class="hero-frame__label">
+                <span class="dot dot--live" aria-hidden="true"></span>
+                <span>Ambientes em movimento</span>
+              </div>
+              <div class="hero-frame__line"></div>
+              <div class="hero-frame__note">
+                Texturas, sombras e proporções pensadas como uma galeria.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="scroll-indicator" type="button" data-scroll-indicator>
+          <span class="scroll-indicator__text">SCROLL</span>
+          <span class="scroll-indicator__line" aria-hidden="true"></span>
+        </button>
+      </section>
+
+      <section class="section journey" id="jornada" aria-label="Jornada">
+        <div class="container section-inner">
+          <header class="section-head reveal">
+            <p class="kicker">NOSSA JORNADA</p>
+            <h2 class="headline">O percurso da excelência técnica e artística</h2>
+          </header>
+
+          <div class="journey-grid">
+            <ol class="steps reveal" aria-label="Etapas do processo">
+              <li class="step">
+                <div class="step__title">Conceito</div>
+                <p class="step__desc">
+                  Entendemos rotina, desejos e restrições. A arquitetura nasce do
+                  que é essencial.
+                </p>
+              </li>
+              <li class="step">
+                <div class="step__title">Curadoria</div>
+                <p class="step__desc">
+                  Materiais, iluminação e mobiliário com foco em longevidade e
+                  coerência estética.
+                </p>
+              </li>
+              <li class="step">
+                <div class="step__title">Execução</div>
+                <p class="step__desc">
+                  Detalhamento, compatibilização e acompanhamento para que o
+                  resultado final seja fiel ao projeto.
+                </p>
+              </li>
+            </ol>
+
+            <div class="journey-media reveal" data-tilt>
+              <div class="media-frame">
+                <video
+                  class="media-frame__video"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                >
+                  <source src="./src/assets/video-camadas.mp4" type="video/mp4" />
+                </video>
+                <div class="media-frame__overlay"></div>
+              </div>
+              <div class="journey-media__caption">
+                <span class="pipe">|</span> Montagem de camadas: espaço, luz, matéria.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section portfolio" id="portfolio" aria-label="Portfólio">
+        <div class="container section-inner">
+          <header class="section-head reveal">
+            <p class="kicker">CURADORIA DE ESPAÇOS</p>
+            <h2 class="headline">Portfólio</h2>
+          </header>
+
+          <div class="portfolio-grid" data-portfolio>
+            <article class="project reveal" data-project data-size="wide" data-title="Apartamento Jardins">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-banheiro.png"
+                    alt="Ambiente interno — apartamento com tons escuros e luz indireta."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Apartamento Jardins</div>
+                  <div class="project__tags">
+                    <span class="tag">Residencial</span>
+                    <span class="tag">Luz indireta</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="project reveal" data-project data-size="tall" data-title="Suíte Paulista">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-biblioteca.png"
+                    alt="Ambiente interno — suíte com paleta noir e detalhes metálicos."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Suíte Paulista</div>
+                  <div class="project__tags">
+                    <span class="tag">Residencial</span>
+                    <span class="tag">Texturas</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="project reveal" data-project data-size="square" data-title="Cozinha Privada">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-cozinha.png"
+                    alt="Ambiente interno — cozinha com linhas retas e materiais naturais."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Cozinha Privada</div>
+                  <div class="project__tags">
+                    <span class="tag">Funcional</span>
+                    <span class="tag">Matéria</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="project reveal" data-project data-size="wide" data-title="Hall & Galeria">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-sala-2.png"
+                    alt="Ambiente interno — hall com composição de luz e sombras."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Hall &amp; Galeria</div>
+                  <div class="project__tags">
+                    <span class="tag">Circulação</span>
+                    <span class="tag">Ritmo</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="project reveal" data-project data-size="square" data-title="Boutique Hotel">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-quarto.png"
+                    alt="Ambiente interno — quarto com atmosfera de hotel boutique."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Boutique Hotel</div>
+                  <div class="project__tags">
+                    <span class="tag">Hospitalidade</span>
+                    <span class="tag">Silêncio</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="project reveal" data-project data-size="tall" data-title="Living Contemporâneo">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-sala.png"
+                    alt="Ambiente interno — living com composição contemporânea e madeira."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Living Contemporâneo</div>
+                  <div class="project__tags">
+                    <span class="tag">Residencial</span>
+                    <span class="tag">Proporção</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+
+            <article class="project reveal" data-project data-size="wide" data-title="Office Lounge">
+              <button class="project__hit" type="button">
+                <figure class="project__media">
+                  <img
+                    src="src/assets/projeto-terracota.png"
+                    alt="Ambiente interno — lounge corporativo com paleta escura."
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="project__meta">
+                  <div class="project__name">Office Lounge</div>
+                  <div class="project__tags">
+                    <span class="tag">Comercial</span>
+                    <span class="tag">Conforto</span>
+                  </div>
+                </div>
+              </button>
+            </article>
+          </div>
+
+          <!-- <p class="note reveal">
+            As imagens acima são apenas referências até você colocar seus 7 assets
+            finais em <span class="mono">src/assets/</span> com os nomes
+            <span class="mono">portfolio-01.jpg</span> … <span class="mono">portfolio-07.jpg</span>.
+          </p> -->
+        </div>
+      </section>
+
+      <section class="section about" id="sobre" aria-label="Sobre">
+        <div class="container section-inner about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-frame">
+              <img
+                src="src/assets/marina-vasconcelos.png"
+                alt="Foto de perfil de Marina Vasconcelos."
+                loading="lazy"
+              />
+              <div class="photo-frame__overlay"></div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="kicker">SOBRE O STUDIO</p>
+            <h2 class="headline">Marina Vasconcelos</h2>
+            <p class="body">
+              Arquiteta e fundadora do Studio Aura, com mais de uma década de prática
+              em projetos residenciais e hospitalidade. O foco é criar espaços
+              silenciosos, precisos e sensoriais — onde cada escolha de material,
+              luz e proporção sustenta o cotidiano com sofisticação.
+            </p>
+            <div class="about-divider" aria-hidden="true"></div>
+            <ul class="about-list" aria-label="Diferenciais">
+              <li>Processo claro, do conceito à obra</li>
+              <li>Curadoria de fornecedores e acabamentos</li>
+              <li>Detalhamento técnico e acompanhamento</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="depoimentos" aria-label="Depoimentos">
+        <div class="container section-inner">
+          <header class="section-head reveal">
+            <p class="kicker">DEPOIMENTOS</p>
+            <h2 class="headline">O que dizem nossos clientes</h2>
+          </header>
+
+          <div class="testimonials-grid">
+            <figure class="quote reveal">
+              <blockquote>
+                A leitura do espaço foi precisa. O resultado ficou elegante, sem
+                excessos — exatamente o que buscávamos.
+              </blockquote>
+              <figcaption>
+                <span class="quote__name">Beatriz A.</span>
+                <span class="pipe">|</span>
+                <span class="quote__meta">Residencial, São Paulo</span>
+              </figcaption>
+            </figure>
+            <figure class="quote reveal">
+              <blockquote>
+                O cuidado com iluminação e materiais elevou o projeto. A obra foi
+                conduzida com rigor e calma.
+              </blockquote>
+              <figcaption>
+                <span class="quote__name">Ricardo M.</span>
+                <span class="pipe">|</span>
+                <span class="quote__meta">Hospitalidade</span>
+              </figcaption>
+            </figure>
+            <figure class="quote reveal">
+              <blockquote>
+                A curadoria fez toda diferença. Tudo se encaixou com coerência e o
+                espaço ficou extremamente confortável.
+              </blockquote>
+              <figcaption>
+                <span class="quote__name">Camila S.</span>
+                <span class="pipe">|</span>
+                <span class="quote__meta">Comercial</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contato" aria-label="Contato">
+        <div class="container section-inner contact-grid">
+          <div class="contact-left reveal">
+            <p class="kicker">CONTATO</p>
+            <h2 class="headline">Transforme seu espaço</h2>
+            <p class="body">
+              Conte o contexto do projeto e o que você busca. Respondemos com
+              próximos passos e um roteiro objetivo para a primeira conversa.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                class="btn btn--primary"
+                data-whatsapp
+                href="https://wa.me/5511999999999"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Conversar no WhatsApp
+              </a>
+              <div class="contact-meta">
+                <div class="meta-row">
+                  <span class="meta-label">E-mail</span>
+                  <span class="pipe">|</span>
+                  <a class="meta-link" href="mailto:contato@studioaura.com.br">contato@studioaura.com.br</a>
+                </div>
+                <div class="meta-row">
+                  <span class="meta-label">Atendimento</span>
+                  <span class="pipe">|</span>
+                  <span class="meta-text">São Paulo + remoto</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-right reveal">
+            <form class="form" data-form novalidate>
+              <div class="field">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" autocomplete="name" required />
+                <p class="field__error" data-error-for="nome" role="status" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+                <p class="field__error" data-error-for="email" role="status" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="tipo">Tipo de projeto</label>
+                <input
+                  id="tipo"
+                  name="tipo"
+                  type="text"
+                  placeholder="Residencial, comercial, hospitalidade…"
+                  required
+                />
+                <p class="field__error" data-error-for="tipo" role="status" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="mensagem">Mensagem</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="5"
+                  placeholder="Conte a situação, prazo e o que você valoriza no projeto."
+                  required
+                ></textarea>
+                <p class="field__error" data-error-for="mensagem" role="status" aria-live="polite"></p>
+              </div>
+
+              <button class="btn btn--ghost btn--block" type="submit">
+                Enviar mensagem
+              </button>
+
+              <div class="form-toast" data-toast role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" aria-label="Rodapé">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-wordmark">STUDIO AURA</div>
+          <div class="footer-sub">Design de Interiores &amp; Arquitetura</div>
+        </div>
+        <div class="footer-right">
+          <a class="footer-link" href="#" aria-label="Instagram">Instagram</a>
+          <a class="footer-link" href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a class="footer-link" href="#" aria-label="Pinterest">Pinterest</a>
+        </div>
+      </div>
+      <div class="footer-line" aria-hidden="true"></div>
+      <div class="container footer-bottom">
+        <small>© <span data-year></span> Studio Aura. Todos os direitos reservados.</small>
+      </div>
+    </footer>
+
+    <dialog class="modal" data-modal aria-label="Detalhes do projeto">
+      <div class="modal__inner">
+        <button class="modal__close" type="button" data-modal-close aria-label="Fechar">
+          <span aria-hidden="true">×</span>
+        </button>
+        <div class="modal__media">
+          <img data-modal-img alt="" />
+        </div>
+        <div class="modal__copy">
+          <p class="kicker">PROJETO</p>
+          <h3 class="modal__title" data-modal-title></h3>
+          <p class="modal__desc" data-modal-desc></p>
+          <div class="modal__actions">
+            <a class="btn btn--primary" href="#contato" data-modal-cta>Solicitar orçamento</a>
+            <button class="btn btn--ghost" type="button" data-modal-next>Próximo</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./src/js/main.js" defer></script>
+  </body>
+</html>
